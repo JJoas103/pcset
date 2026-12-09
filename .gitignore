@@ -7,6 +7,9 @@
 # Maven
 target/
 
+# DB 접속 정보 (비밀번호 포함) — db.properties.example 참고
+src/main/resources/db.properties
+
 # IDE
 .idea/
 .vscode/
@@ -20,6 +23,3 @@ target/
 .Trashes
 ehthumbs.db
 Thumbs.db
-
-# Local DB credentials
-src/main/java/resources/db.properties

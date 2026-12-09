@@ -1,3 +1,0 @@
-db.url=jdbc:mysql://localhost:3306/yuls
-db.user=root
-db.pass=

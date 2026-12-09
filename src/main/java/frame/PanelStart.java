@@ -19,7 +19,7 @@ public class PanelStart extends JPanel {
         setBackground(Color.WHITE);
 
         //============== 상단 이미지 패널 ==============================
-        ImageIcon originalIcon = new ImageIcon("src\\main\\java\\img\\mainImage.png");
+        ImageIcon originalIcon = new ImageIcon(getClass().getResource("/img/mainImage.png"));
         Image scaledImg = originalIcon.getImage().getScaledInstance(600, 550, Image.SCALE_SMOOTH);
         JLabel imgLabel = new JLabel(new ImageIcon(scaledImg));
 

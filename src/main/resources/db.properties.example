@@ -1,0 +1,5 @@
+# 이 파일을 복사해 같은 폴더에 db.properties 로 저장한 뒤 본인 환경에 맞게 수정하세요.
+# db.properties 는 .gitignore 로 커밋되지 않습니다.
+db.url=jdbc:mysql://localhost:3306/yuls
+db.user=root
+db.password=YOUR_PASSWORD

@@ -31,7 +31,7 @@ public class PanelLogin extends JPanel {
         setBackground(Color.WHITE);
 
         //============== 상단 이미지 패널 ==============================
-        ImageIcon originalIcon = new ImageIcon("src\\main\\java\\img\\loginImage.png");
+        ImageIcon originalIcon = new ImageIcon(getClass().getResource("/img/loginImage.png"));
         Image scaledImg = originalIcon.getImage().getScaledInstance(600, 480, Image.SCALE_SMOOTH);
         JLabel imgLabel = new JLabel(new ImageIcon(scaledImg));
 

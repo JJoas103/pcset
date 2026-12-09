@@ -30,7 +30,7 @@ public class PanelJoin extends JPanel {
         MemberDAO memberDAO = new MemberDAO();
 
         //============== 상단 이미지 패널 ==============================
-        ImageIcon originalIcon = new ImageIcon("src\\main\\java\\img\\loginImage.png");
+        ImageIcon originalIcon = new ImageIcon(getClass().getResource("/img/loginImage.png"));
         Image scaledImg = originalIcon.getImage().getScaledInstance(600, 300, Image.SCALE_SMOOTH);
         JLabel imgLabel = new JLabel(new ImageIcon(scaledImg));
 
