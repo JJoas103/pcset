@@ -162,13 +162,14 @@ WHERE s.seat_idx = ? AND s.status = 0 AND m.mem_idx = ?
 ## 🚀 실행 방법
 
 ```bash
-# 1. MySQL에 스키마 생성 후 member / seat / food / orders / time_menu / log 테이블 생성
+# 1. DB·테이블 생성 및 초기 데이터 입력 (좌석 50석, 요금제, 음식 메뉴, 테스트 계정)
+mysql -u root -p < sql/schema.sql
+#    테스트 계정: admin / admin1234 (관리자), user1 / user1234, user2 / user1234
 # 2. DB 접속 정보 설정 (db.properties 는 .gitignore 처리되어 커밋되지 않음)
 cp src/main/resources/db.properties.example src/main/resources/db.properties
 #    → db.url / db.user / db.password 를 본인 환경에 맞게 수정
 # 3. 빌드 및 실행
-mvn clean compile
-mvn exec:java -Dexec.mainClass="com.pcbang.PcRoomMain"
+mvn compile exec:java
 ```
 
 <br>

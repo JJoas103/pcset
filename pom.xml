@@ -52,11 +52,14 @@
                 </configuration>
             </plugin>
 
-            <!-- (선택) 실행용: mvn exec:java -Dexec.mainClass="패키지.메인클래스" -->
+            <!-- 실행: mvn compile exec:java -->
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.3.0</version>
+                <configuration>
+                    <mainClass>com.pcbang.PcRoomMain</mainClass>
+                </configuration>
             </plugin>
         </plugins>
     </build>
